@@ -15,6 +15,13 @@
   --slate:   #6B7A8D;
   --border:  rgba(15,25,35,0.1);
   --border-strong: rgba(15,25,35,0.18);
+
+  /* Aliases used by About/Services/Clients/News/Contact components so every
+     page shares one design system (previously undefined -> broken styling) */
+  --cream: var(--white);
+  --font-cormorant: 'Playfair Display', serif;
+  --font-syne: 'Plus Jakarta Sans', sans-serif;
+  --font-dm: 'Plus Jakarta Sans', sans-serif;
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }

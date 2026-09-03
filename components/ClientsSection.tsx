@@ -134,12 +134,12 @@ export default function ClientsSection() {
                 fontFamily:"'Playfair Display',serif",
                 fontSize:"clamp(52px,6vw,80px)",fontWeight:400,
                 color:"#FAFAF8",lineHeight:1,
-              }}>20<span style={{color:"var(--gold-lt)"}}>+</span></p>
+              }}>7</p>
               <p style={{
                 fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"12px",fontWeight:500,
                 letterSpacing:"0.1em",textTransform:"uppercase",
                 color:"rgba(250,250,248,0.45)",marginTop:"6px",
-              }}>University Partners Globally</p>
+              }}>Markets — Pakistan to Central Asia</p>
             </div>
             <Link href="/clients" style={{
               display:"inline-flex",alignItems:"center",gap:"8px",

@@ -6,7 +6,7 @@ const milestones = [
   {
     year: '2012',
     title: 'The Founding Vision',
-    body: 'ARINTLS was born from a simple frustration: world-class institutions and global enterprises lacked a trusted, on-the-ground partner to navigate South Asian markets with credibility and precision.',
+    body: 'ARINTLS was born from a simple frustration: universities and education partners lacked a trusted, on-the-ground partner to navigate South and Southeast Asian markets with credibility and precision.',
   },
   {
     year: '2015',
@@ -15,18 +15,18 @@ const milestones = [
   },
   {
     year: '2018',
-    title: 'Business Implementation Practice',
-    body: 'Expanded into corporate market entry, helping multinational companies establish presence, navigate compliance, and build commercial partnerships across Pakistan and beyond.',
+    title: 'Institutional Partnerships Expansion',
+    body: 'Expanded our academic alliances practice, formalising partnerships with governments, scholarship bodies, and educational organisations across South Asia and the Gulf.',
   },
   {
     year: '2022',
     title: 'Regional Scale',
-    body: 'With offices in Lahore and Karachi and partner networks in Southeast Asia, ARINTLS now serves institutions and corporations across six high-growth markets.',
+    body: 'With offices in Lahore and Karachi and partner networks across the Gulf and Central Asia, ARINTLS now serves institutions across seven high-growth markets.',
   },
   {
     year: 'Today',
     title: 'Accelerating the Future',
-    body: 'Over 40 partner institutions, thousands of student placements, and dozens of successful market entries later — we continue to set the standard for what international consultancy should look like.',
+    body: 'Over 20 partner institutions, thousands of student placements, and a growing network of education partners later — we continue to set the standard for what an international education consultancy should look like.',
   },
 ];
 

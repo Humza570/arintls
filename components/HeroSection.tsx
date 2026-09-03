@@ -37,7 +37,7 @@ export default function HeroSection() {
       }}>
         {/* Location tags */}
         <div style={{ display:"flex", gap:"12px", flexWrap:"wrap", marginBottom:"40px", animation:"fadeUp 0.7s ease 0.1s both" }}>
-          {["India", "Pakistan", "UAE"].map(loc => (
+          {["Pakistan", "UAE", "Central Asia"].map(loc => (
             <span key={loc} style={{
               display:"inline-flex", alignItems:"center", gap:"5px",
               fontFamily:"'Plus Jakarta Sans',sans-serif",
@@ -61,9 +61,9 @@ export default function HeroSection() {
           marginBottom:"28px",
           animation:"fadeUp 0.8s ease 0.2s both",
         }}>
-          Where Global <br/>
-          Ambition Meets<br/>
-          <em style={{ color:"var(--gold-lt)" }}>Local Expertise</em>
+          Building Global<br/>
+          Partnerships That<br/>
+          Create <em style={{ color:"var(--gold-lt)" }}>Lasting Impact</em>
         </h1>
 
         <p style={{
@@ -73,16 +73,18 @@ export default function HeroSection() {
           maxWidth:"420px", marginBottom:"44px",
           animation:"fadeUp 0.8s ease 0.35s both",
         }}>
-          ARINTLS is a specialised market entry firm helping universities and
-          businesses establish a credible, sustainable presence across South Asia.
+          ARINTLS empowers universities, colleges, educational organisations, and
+          recruitment partners to expand internationally through strategic student
+          recruitment, market development, institutional partnerships, and
+          in-country representation.
         </p>
 
         <div style={{ display:"flex", gap:"14px", flexWrap:"wrap", animation:"fadeUp 0.8s ease 0.5s both" }}>
-          <Link href="/services" className="btn-primary">
-            Our Services <ArrowRight size={14}/>
+          <Link href="/contact" className="btn-primary">
+            Partner With Us <ArrowRight size={14}/>
           </Link>
-          <Link href="/about" className="btn-outline-light">
-            Our Story
+          <Link href="/contact" className="btn-outline-light">
+            Talk to Our Experts
           </Link>
         </div>
 
@@ -97,8 +99,8 @@ export default function HeroSection() {
         }}>
           {[
             { n:"20+", l:"University Partners" },
-            { n:"7+",  l:"Years Experience" },
-            { n:"4",   l:"Office Locations" },
+            { n:"7",   l:"Markets Covered" },
+            { n:"6",   l:"Core Services" },
           ].map((s,i) => (
             <div key={s.l} style={{ borderRight: i<2 ? "1px solid rgba(255,255,255,0.08)":"none", paddingRight: i<2?"20px":"0", paddingLeft: i>0?"20px":"0" }}>
               <div style={{ fontFamily:"'Playfair Display',serif", fontSize:"clamp(28px,3vw,40px)", fontWeight:400, color:"#FAFAF8", lineHeight:1 }}>{s.n}</div>
@@ -137,7 +139,7 @@ export default function HeroSection() {
           animation:"slideLeft 0.8s ease 1.2s both",
         }}>
           <div style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontSize:"9px", fontWeight:700, letterSpacing:"0.25em", textTransform:"uppercase", color:"var(--gold-lt)", marginBottom:"4px" }}>Market Presence</div>
-          <div style={{ fontFamily:"'Playfair Display',serif", fontSize:"20px", fontWeight:400, color:"#FAFAF8", lineHeight:1.1 }}>South Asia<br/><em style={{fontSize:"14px", fontWeight:300, color:"rgba(250,250,248,0.5)"}}>India · Pakistan · UAE</em></div>
+          <div style={{ fontFamily:"'Playfair Display',serif", fontSize:"20px", fontWeight:400, color:"#FAFAF8", lineHeight:1.1 }}>South &amp; Southeast Asia<br/><em style={{fontSize:"14px", fontWeight:300, color:"rgba(250,250,248,0.5)"}}>Pakistan · UAE · Central Asia</em></div>
         </div>
       </div>
 

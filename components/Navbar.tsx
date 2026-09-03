@@ -8,13 +8,15 @@ const navLinks = [
   { label: "About Us", href: "/about", children: [
     { label: "Our Story", href: "/about#story" },
     { label: "Mission & Vision", href: "/about#mission" },
-    { label: "Our Advantages", href: "/about#advantages" },
+    { label: "Why AR International", href: "/about#advantages" },
   ]},
   { label: "Services", href: "/services", children: [
+    { label: "Student Recruitment", href: "/services#recruitment" },
     { label: "Market Development", href: "/services#development" },
-    { label: "Market Entry", href: "/services#entry" },
-    { label: "Market Presence", href: "/services#presence" },
-    { label: "Market Expansion", href: "/services#expansion" },
+    { label: "Institutional Partnerships", href: "/services#partnerships" },
+    { label: "In-Country Representation", href: "/services#representation" },
+    { label: "International Marketing", href: "/services#marketing" },
+    { label: "Strategic Consultancy", href: "/services#consultancy" },
   ]},
   { label: "Clients", href: "/clients" },
   { label: "News & Insights", href: "/news" },
@@ -73,7 +75,7 @@ export default function Navbar() {
               color: darkNav ? "var(--slate)" : "rgba(250,250,248,0.55)",
               transition:"color 0.4s",
             }}>
-              Global Market Entry
+              Global Education Partnerships
             </span>
           </div>
         </Link>

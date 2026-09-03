@@ -1,43 +1,61 @@
 "use client";
 import Link from "next/link";
-import { ArrowRight, TrendingUp, Globe, Users, BarChart3 } from "lucide-react";
+import { ArrowRight, GraduationCap, Globe, Handshake, MapPin, Megaphone, LineChart } from "lucide-react";
 
 const services = [
   {
-    icon: Globe,
+    icon: GraduationCap,
     number: "01",
+    title: "Student Recruitment",
+    subtitle: "Genuine Students, Trusted Partners",
+    desc: "Helping institutions recruit qualified, genuine students through carefully selected recruitment partners, targeted marketing campaigns, and regional expertise.",
+    tags: ["Agent Network Management", "Conversion Campaigns", "Market Diversification"],
+    href: "/services#recruitment",
+  },
+  {
+    icon: Globe,
+    number: "02",
     title: "Market Development",
-    subtitle: "Test The Market Before You Enter",
-    desc: "Bespoke research, stakeholder introductions, and strategy design for institutions with limited knowledge of South Asian markets.",
-    tags: ["Market Research", "Stakeholder Mapping", "Strategy Design"],
+    subtitle: "Expand Confidently Into New Regions",
+    desc: "Research-driven market entry strategies backed by market intelligence, competitor analysis, and recruitment planning.",
+    tags: ["Market Intelligence", "Regional Strategy", "Country Reports"],
     href: "/services#development",
   },
   {
-    icon: TrendingUp,
-    number: "02",
-    title: "Market Entry",
-    subtitle: "Strategic Advice Based On Experience",
-    desc: "End-to-end support executing your market entry plan — from staff recruitment and training to legal compliance and roadmap development.",
-    tags: ["Staff Recruitment", "Legal & Compliance", "Road Map"],
-    href: "/services#entry",
-  },
-  {
-    icon: Users,
+    icon: Handshake,
     number: "03",
-    title: "Market Presence",
-    subtitle: "Everything You Need To Operate",
-    desc: "Dedicated office space, in-country team management, stakeholder relations, and monthly reporting so you can focus on growth.",
-    tags: ["Office Space", "Team Management", "Monthly Reporting"],
-    href: "/services#presence",
+    title: "Institutional Partnerships",
+    subtitle: "Connecting You With The Right Partners",
+    desc: "Connecting universities with schools, colleges, governments, scholarship bodies, and educational organisations worldwide.",
+    tags: ["MOUs", "Academic Alliances", "Government Engagement"],
+    href: "/services#partnerships",
   },
   {
-    icon: BarChart3,
+    icon: MapPin,
     number: "04",
-    title: "Market Expansion",
-    subtitle: "Analyse, Improve & Scale",
-    desc: "For institutions already operating — we help review performance, reduce costs, and scale existing structures for improved ROI.",
-    tags: ["ROI Analysis", "Cost Reduction", "Scale Strategy"],
-    href: "/services#expansion",
+    title: "In-Country Representation",
+    subtitle: "Your Trusted Local Presence",
+    desc: "We represent universities in key international markets, providing local expertise, relationship management, recruitment oversight, and stakeholder engagement.",
+    tags: ["Local Expertise", "Relationship Management", "Recruitment Oversight"],
+    href: "/services#representation",
+  },
+  {
+    icon: Megaphone,
+    number: "05",
+    title: "International Marketing",
+    subtitle: "Grow Your Global Visibility",
+    desc: "Strategic campaigns designed specifically for international education — from digital marketing to education fairs and brand positioning.",
+    tags: ["Digital Marketing", "Education Fairs", "Brand Positioning"],
+    href: "/services#marketing",
+  },
+  {
+    icon: LineChart,
+    number: "06",
+    title: "Strategic Consultancy",
+    subtitle: "Evidence-Based Recommendations",
+    desc: "Supporting leadership teams with evidence-based recommendations to strengthen international recruitment and engagement.",
+    tags: ["Recruitment Performance", "Market Entry Planning", "Growth Roadmaps"],
+    href: "/services#consultancy",
   },
 ];
 
@@ -60,8 +78,8 @@ export default function ServicesSection() {
           <div>
             <p className="label" style={{ marginBottom: "16px" }}>What We Do</p>
             <h2 className="display" style={{ fontSize: "clamp(36px,4.5vw,60px)", color: "var(--navy)" }}>
-              Four Stages of<br/>
-              <em style={{ color: "var(--teal)" }}>Sustainable Growth</em>
+              Six Pillars of<br/>
+              <em style={{ color: "var(--teal)" }}>International Growth</em>
             </h2>
           </div>
           <div>
@@ -70,9 +88,9 @@ export default function ServicesSection() {
               fontSize: "15px", fontWeight: 300, lineHeight: 1.8,
               color: "var(--slate)", marginBottom: "24px",
             }}>
-              Our services follow the natural progression of any successful market
-              expansion — from initial research through to full in-country operations
-              and beyond.
+              From student recruitment and market development to institutional
+              partnerships and in-country representation — our services span
+              every phase of international education expansion.
             </p>
             <Link href="/services" style={{
               display: "inline-flex", alignItems: "center", gap: "8px",
@@ -94,7 +112,7 @@ export default function ServicesSection() {
         {/* Service cards grid */}
         <div style={{
           display: "grid",
-          gridTemplateColumns: "repeat(2, 1fr)",
+          gridTemplateColumns: "repeat(3, 1fr)",
           gap: "0",
           border: "1px solid var(--border)",
         }}>
@@ -103,9 +121,9 @@ export default function ServicesSection() {
             return (
               <Link key={s.number} href={s.href} style={{
                 display: "block", textDecoration: "none",
-                padding: "48px 44px",
-                borderRight: i % 2 === 0 ? "1px solid var(--border)" : "none",
-                borderBottom: i < 2 ? "1px solid var(--border)" : "none",
+                padding: "48px 40px",
+                borderRight: i % 3 !== 2 ? "1px solid var(--border)" : "none",
+                borderBottom: i < 3 ? "1px solid var(--border)" : "none",
                 background: "#FAFAF8",
                 position: "relative", overflow: "hidden",
                 transition: "all 0.3s ease",
@@ -157,7 +175,7 @@ export default function ServicesSection() {
                   letterSpacing: "0.25em", textTransform: "uppercase",
                   color: "var(--gold)", marginBottom: "10px",
                 }}>
-                  Stage {s.number}
+                  Service {s.number}
                 </p>
 
                 <h3 style={{

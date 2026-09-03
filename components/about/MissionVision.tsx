@@ -115,7 +115,7 @@ export default function MissionVision() {
                 marginBottom: '28px',
               }}
             >
-              To make the world's best{' '}
+              To make international education{' '}
               <span style={{ fontStyle: 'italic', color: 'var(--gold)' }}>opportunities</span>{' '}
               accessible — and actionable.
             </h2>
@@ -127,7 +127,7 @@ export default function MissionVision() {
                 color: 'rgba(15,15,25,0.65)',
               }}
             >
-              We exist to remove the friction between global ambition and local reality. Whether it is a university seeking students across borders or a corporation penetrating a new economy, ARINTLS provides the intelligence, relationships, and execution capacity to make it happen — reliably and at scale.
+              We exist to remove the friction between institutional ambition and local reality. Whether it is a university seeking students across borders or an education partner building recognition in a new market, ARINTLS provides the intelligence, relationships, and execution capacity to make it happen — reliably and at scale.
             </p>
           </div>
 
@@ -162,7 +162,7 @@ export default function MissionVision() {
                 marginBottom: '28px',
               }}
             >
-              The defining bridge between East and West in the{' '}
+              The most trusted bridge between institutions and the{' '}
               <span style={{ fontStyle: 'italic', color: 'var(--gold)' }}>knowledge economy</span>.
             </h2>
             <p
@@ -173,7 +173,7 @@ export default function MissionVision() {
                 color: 'rgba(15,15,25,0.65)',
               }}
             >
-              We envision a future where geography is never a barrier to institutional growth or business success. ARINTLS will be recognised as the premier partner for any organisation that takes international market entry seriously — not as an experiment, but as a strategic imperative.
+              We envision a future where geography is never a barrier to institutional growth. ARINTLS will be recognised as the premier partner for any university or education organisation that takes international student recruitment and market entry seriously — not as an experiment, but as a strategic imperative.
             </p>
           </div>
         </div>

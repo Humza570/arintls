@@ -23,21 +23,24 @@ export default function AboutStrip() {
 
           {/* Left */}
           <div>
-            <p className="label-light" style={{ marginBottom:"16px" }}>Our Story</p>
+            <p className="label-light" style={{ marginBottom:"16px" }}>About Us</p>
             <h2 className="display" style={{ fontSize:"clamp(34px,4.5vw,60px)", color:"#FAFAF8", marginBottom:"28px" }}>
-              Born From a Vision<br/>
-              to <em style={{ color:"var(--gold-lt)" }}>Bridge Worlds</em>
+              Building Trusted<br/>
+              Partnerships That <em style={{ color:"var(--gold-lt)" }}>Drive Growth</em>
             </h2>
 
             <p style={{ fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"15px",fontWeight:300,lineHeight:1.85,color:"rgba(250,250,248,0.55)",marginBottom:"18px" }}>
-              ARINTLS emerged from the convergence of two proven forces — Asia's
-              leading higher education market entry expertise and Pakistan's most
-              trusted business implementation network.
+              At ARINTLS, we believe that international education is a catalyst
+              for global collaboration, institutional growth, and life-changing
+              opportunities. We work alongside universities, higher education
+              institutions, pathway providers, governments, and education partners
+              to deliver sustainable international growth strategies.
             </p>
             <p style={{ fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"15px",fontWeight:300,lineHeight:1.85,color:"rgba(250,250,248,0.55)",marginBottom:"40px" }}>
-              Together, we offer something neither could alone: complete,
-              end-to-end market entry across the entire South Asian region —
-              with the trust, accountability, and local knowledge to make it count.
+              From market entry and student recruitment to partnership development
+              and strategic representation, our team delivers solutions tailored
+              to each institution&apos;s objectives — combining regional expertise
+              with a global perspective.
             </p>
 
             <Link href="/about" className="btn-primary" style={{ display:"inline-flex" }}>
@@ -62,9 +65,9 @@ export default function AboutStrip() {
                 fontStyle:"italic",fontSize:"18px",lineHeight:1.7,
                 color:"rgba(250,250,248,0.7)",marginBottom:"24px",
               }}>
-                "We are a young, dynamic company with one ambition — to become the
-                most trusted market entry partner for global academic institutions
-                expanding into South Asia."
+                &quot;Our commitment is simple: building trusted partnerships that
+                drive sustainable international success for the institutions we
+                represent.&quot;
               </p>
               <div style={{ display:"flex",alignItems:"center",gap:"12px" }}>
                 <div style={{ width:"38px",height:"38px",borderRadius:"50%",background:"var(--gold)",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"'Playfair Display',serif",fontWeight:700,fontSize:"15px",color:"var(--navy)" }}>F</div>
@@ -79,9 +82,9 @@ export default function AboutStrip() {
             <div style={{ display:"grid",gridTemplateColumns:"1fr 1fr",border:"1px solid rgba(250,250,248,0.1)" }}>
               {[
                 {v:"2018",l:"Founded"},
-                {v:"2",l:"Countries"},
+                {v:"7",l:"Countries Served"},
                 {v:"30+",l:"Team Members"},
-                {v:"4",l:"City Offices"},
+                {v:"20+",l:"Partner Institutions"},
               ].map((item,i) => (
                 <div key={item.l} style={{
                   padding:"24px",

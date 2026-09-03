@@ -129,10 +129,10 @@ export default function AboutHero() {
             transition: 'opacity 0.7s ease 0.15s, transform 0.7s ease 0.15s',
           }}
         >
-          Where Global{' '}
-          <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Strategy</span>
-          {' '}Meets Local{' '}
-          <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Mastery</span>
+          Building Global{' '}
+          <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Partnerships</span>
+          {' '}That Create Lasting{' '}
+          <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Impact</span>
         </h1>
 
         {/* Sub paragraph */}
@@ -150,7 +150,7 @@ export default function AboutHero() {
             transition: 'opacity 0.7s ease 0.3s, transform 0.7s ease 0.3s',
           }}
         >
-          ARINTLS is a premier international consultancy bridging world-class institutions and global enterprises with the high-growth markets of South and Southeast Asia. We do not merely advise — we implement, embed, and deliver.
+          ARINTLS empowers universities, colleges, educational organisations, and recruitment partners to expand internationally through strategic student recruitment, market development, institutional partnerships, and in-country representation.
         </p>
 
         {/* Stat row */}
@@ -166,9 +166,9 @@ export default function AboutHero() {
           }}
         >
           {[
-            { num: '12+', label: 'Years of Practice' },
-            { num: '40+', label: 'Partner Institutions' },
-            { num: '6', label: 'Markets Covered' },
+            { num: '2018', label: 'Founded' },
+            { num: '20+', label: 'Partner Institutions' },
+            { num: '7', label: 'Markets Covered' },
           ].map((stat) => (
             <div key={stat.num} style={{ borderLeft: '1px solid rgba(197,160,85,0.3)', paddingLeft: '24px' }}>
               <div

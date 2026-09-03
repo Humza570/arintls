@@ -20,12 +20,12 @@ const offices = [
     phone: '+92 21 XXXX XXXX',
   },
   {
-    city: 'Kuala Lumpur',
-    country: 'Malaysia',
+    city: 'Dubai',
+    country: 'UAE',
     type: 'Partner Office',
-    address: 'KLCC, Kuala Lumpur',
-    email: 'asia@arintls.com',
-    phone: '+60 3 XXXX XXXX',
+    address: 'Business Bay, Dubai',
+    email: 'uae@arintls.com',
+    phone: '+971 4 XXX XXXX',
   },
 ];
 

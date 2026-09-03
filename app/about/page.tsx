@@ -9,7 +9,7 @@ import CTASection from '@/components/CTASection';
 export const metadata = {
   title: 'About Us | ARINTLS',
   description:
-    'ARINTLS is a premier international consultancy bridging world-class institutions and global enterprises with the high-growth markets of South and Southeast Asia.',
+    'ARINTLS empowers universities, colleges, educational organisations, and recruitment partners to expand internationally through strategic student recruitment, market development, and institutional partnerships across South and Southeast Asia.',
 };
 
 export default function AboutPage() {

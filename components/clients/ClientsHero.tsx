@@ -22,7 +22,7 @@ export default function ClientsHero() {
           Trusted by Institutions That{' '}<span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Take Growth Seriously</span>
         </h1>
         <p className="ch-fade" style={{ fontFamily: 'var(--font-dm)', fontSize: '17px', lineHeight: 1.8, color: 'rgba(240,232,215,0.6)', maxWidth: '560px', opacity: 0, transform: 'translateY(30px)', transition: 'opacity 0.7s ease 0.3s, transform 0.7s ease 0.3s' }}>
-          From leading UK universities to global corporations entering Pakistan, our client portfolio reflects the breadth and depth of what ARINTLS has been trusted to deliver.
+          From leading universities to education organisations and recruitment partners across South and Southeast Asia, our client portfolio reflects the breadth of what ARINTLS has been trusted to deliver.
         </p>
       </div>
       <style>{`.animate-in { opacity: 1 !important; transform: translateY(0) !important; }`}</style>

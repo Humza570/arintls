@@ -27,10 +27,10 @@ const articles = [
     featured: false,
   },
   {
-    category: 'Business Intelligence',
+    category: 'Strategic Perspective',
     date: 'February 2025',
-    title: 'The Real Cost of Market Entry in Pakistan: What Companies Get Wrong',
-    excerpt: 'Most market entry budgets are wrong — not by a little, but systematically. We examine the most common financial and operational miscalculations made by international companies and how to avoid them.',
+    title: 'Institutional Partnerships 101: How MOUs Actually Translate Into Student Pipelines',
+    excerpt: 'Signing a Memorandum of Understanding is the easy part. We examine what separates institutional partnerships that generate real enrolment from those that stay on paper.',
     readTime: '7 min read',
     featured: false,
   },
@@ -45,9 +45,9 @@ const articles = [
   {
     category: 'Market Intelligence',
     date: 'January 2025',
-    title: 'Investment Climate Pakistan 2025: Sectors to Watch for International Business',
-    excerpt: 'Following a period of macroeconomic stabilisation, Pakistan is attracting renewed interest from international investors. We identify five sectors with the most compelling market entry opportunities.',
-    readTime: '9 min read',
+    title: 'Central Asia\'s Emerging Student Markets: What Universities Should Know',
+    excerpt: 'Interest in international education is rising fast across Central Asia. We identify the countries and disciplines where demand is outpacing current supply of study-abroad guidance.',
+    readTime: '6 min read',
     featured: false,
   },
   {
@@ -61,14 +61,14 @@ const articles = [
   {
     category: 'Regulatory Update',
     date: 'December 2024',
-    title: 'SECP Company Registration in 2025: What Has Changed and Why It Matters',
-    excerpt: 'Pakistan\'s Securities and Exchange Commission has streamlined several registration processes. We detail the practical implications for international companies planning to incorporate.',
+    title: 'Scholarship Body Partnerships: A Practical Guide for International Institutions',
+    excerpt: 'Government-backed scholarship programmes are one of the fastest-growing routes to qualified students in our core markets. We detail how institutions can position themselves as approved partners.',
     readTime: '5 min read',
     featured: false,
   },
 ];
 
-const categories = ['All', 'Market Intelligence', 'Regulatory Update', 'Strategic Perspective', 'Business Intelligence', 'ARINTLS News'];
+const categories = ['All', 'Market Intelligence', 'Regulatory Update', 'Strategic Perspective', 'ARINTLS News'];
 
 export default function NewsGrid() {
   const [active, setActive] = useState('All');

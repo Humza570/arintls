@@ -40,10 +40,10 @@ export default function ServicesHero() {
           <span style={{ fontFamily: 'var(--font-syne)', fontSize: '11px', letterSpacing: '0.25em', color: 'var(--gold)', textTransform: 'uppercase' }}>What We Do</span>
         </div>
         <h1 className="sh-fade" style={{ fontFamily: 'var(--font-cormorant)', fontSize: 'clamp(52px, 7vw, 96px)', fontWeight: 600, color: 'var(--cream)', lineHeight: 1.05, maxWidth: '820px', marginBottom: '36px', opacity: 0, transform: 'translateY(30px)', transition: 'opacity 0.7s ease 0.15s, transform 0.7s ease 0.15s' }}>
-          Services Engineered for{' '}<span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Real-World</span>{' '}Market Entry
+          Six Services, One{' '}<span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Unified</span>{' '}Methodology
         </h1>
         <p className="sh-fade" style={{ fontFamily: 'var(--font-dm)', fontSize: '17px', lineHeight: 1.8, color: 'rgba(240,232,215,0.6)', maxWidth: '580px', opacity: 0, transform: 'translateY(30px)', transition: 'opacity 0.7s ease 0.3s, transform 0.7s ease 0.3s' }}>
-          Two distinct practice areas, one unified methodology. Whether you are an institution expanding student reach or an enterprise entering a new economy, ARINTLS provides the full spectrum of support — from intelligence to implementation.
+          From student recruitment and market development to institutional partnerships, in-country representation, international marketing, and strategic consultancy — ARINTLS delivers solutions tailored to each institution&apos;s objectives.
         </p>
       </div>
       <style>{`.animate-in { opacity: 1 !important; transform: translateY(0) !important; }`}</style>

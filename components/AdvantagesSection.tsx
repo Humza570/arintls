@@ -3,12 +3,12 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 const advantages = [
-  { icon:"🎓", title:"Exclusively Education", desc:"A decade of focus on international higher education market entry. We speak the language of universities, agents, and students." },
-  { icon:"📊", title:"Transparent & Accountable", desc:"Open pricing, monthly reporting, no hidden costs. You always know exactly what your investment achieves on the ground." },
-  { icon:"👥", title:"Dedicated Teams Per Partner", desc:"Each client receives a dedicated in-country team, hired to match your brand ethos and institutional requirements." },
-  { icon:"📈", title:"Performance-Oriented", desc:"Our model is aligned with your success. We work toward your specific growth targets, not generic benchmarks." },
-  { icon:"🌏", title:"Deep Local Networks", desc:"From recruitment agents to government bodies — our on-the-ground relationships open doors others cannot." },
-  { icon:"⚡", title:"Flexible Engagement", desc:"No long-term lock-ins. Open salary structures, flexible contracts, and a commitment to building something that lasts." },
+  { icon:"🌍", title:"Local Knowledge, Global Perspective", desc:"Our consultants understand both institutional priorities and regional market realities — a rare combination in this industry." },
+  { icon:"🤝", title:"Trusted Partnerships", desc:"Long-term relationships built on transparency, integrity, and measurable outcomes with every institution we represent." },
+  { icon:"📊", title:"Data-Driven Decisions", desc:"Every strategy is backed by market intelligence, recruitment trends, and regional insights — not guesswork." },
+  { icon:"🌏", title:"Global Network", desc:"Working with education partners, institutions, schools, and recruitment professionals across multiple countries." },
+  { icon:"🌱", title:"Sustainable Growth", desc:"We don't chase numbers — we build recruitment models designed for long-term success, not short-term spikes." },
+  { icon:"📋", title:"Dedicated Account Management", desc:"Transparent reporting and a dedicated account manager for every partner, so you always know where things stand." },
 ];
 
 export default function AdvantagesSection() {
@@ -37,9 +37,9 @@ export default function AdvantagesSection() {
               fontSize: "17px", fontWeight: 300, lineHeight: 1.8,
               color: "var(--slate)",
             }}>
-              We built ARINTLS on the belief that global institutions deserve a partner
-              that is as invested in their success as they are — transparent, expert,
-              and relentlessly performance-focused.
+              Regional expertise, proven recruitment experience, and trusted
+              institutional relationships — backed by strategic market intelligence
+              and transparent reporting at every step.
             </p>
           </div>
         </div>

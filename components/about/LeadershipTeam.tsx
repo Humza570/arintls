@@ -18,8 +18,8 @@ const team = [
   {
     initials: 'TM',
     name: 'Tariq Mahmood',
-    title: 'Director, Business Implementation',
-    bio: 'Tariq brings 15 years of corporate advisory experience, specialising in regulatory market entry, joint ventures, and commercial partnership structuring for multinationals entering South Asian markets.',
+    title: 'Director, Institutional Partnerships',
+    bio: 'Tariq brings 15 years of experience building academic alliances, MOUs, and government relationships — structuring partnerships that connect universities with schools, scholarship bodies, and education organisations across the region.',
   },
   {
     initials: 'NI',

@@ -4,8 +4,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "ARINTLS — Global Education & Market Entry",
-  description: "ARINTLS helps academic institutions and businesses expand across Asia and Pakistan through transparent, performance-driven market entry solutions.",
+  title: "ARINTLS — Building Global Partnerships That Create Lasting Impact",
+  description: "ARINTLS empowers universities, colleges, educational organisations, and recruitment partners to expand internationally through strategic student recruitment, market development, institutional partnerships, and in-country representation.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -21,18 +21,19 @@ export default function CTASection() {
         }}>
           {/* Left text */}
           <div style={{ padding: "72px 64px", borderRight: "1.5px solid var(--border)" }}>
-            <p className="label" style={{ marginBottom: "20px" }}>Ready to Start?</p>
+            <p className="label" style={{ marginBottom: "20px" }}>Ready to Expand?</p>
             <h2 className="display" style={{ fontSize: "clamp(34px,4vw,56px)", color: "var(--navy)", marginBottom: "24px" }}>
-              Let&apos;s Build Something<br/>
-              <em style={{ color: "var(--teal)" }}>Extraordinary Together</em>
+              Ready to Expand Your<br/>
+              <em style={{ color: "var(--teal)" }}>Global Presence?</em>
             </h2>
             <p style={{ fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"15px",fontWeight:300,lineHeight:1.8,color:"var(--slate)",maxWidth:"420px",marginBottom:"40px" }}>
-              Whether you are testing a new market or looking to scale an existing
-              presence — our team is ready to design a solution around your ambitions.
+              Whether you&apos;re entering a new market, strengthening recruitment,
+              or building long-term international partnerships — let&apos;s shape
+              your global growth together.
             </p>
             <div style={{ display:"flex",gap:"14px",flexWrap:"wrap",marginBottom:"48px" }}>
               <Link href="/contact" className="btn-primary">
-                Start a Conversation <ArrowRight size={14}/>
+                Partner With Us <ArrowRight size={14}/>
               </Link>
               <Link href="/services" className="btn-outline-dark">
                 Explore Services

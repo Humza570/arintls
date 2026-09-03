@@ -17,17 +17,19 @@ const offices = [
     email: 'karachi@arintls.com',
   },
   {
-    city: 'Kuala Lumpur',
+    city: 'Dubai',
     label: 'Partner Office',
-    address: 'KLCC, Kuala Lumpur, Malaysia',
-    phone: '+60 3 XXXX XXXX',
-    email: 'asia@arintls.com',
+    address: 'Business Bay, Dubai, UAE',
+    phone: '+971 4 XXX XXXX',
+    email: 'uae@arintls.com',
   },
 ];
 
 const enquiryTypes = [
-  'Education Market Entry',
-  'Business Implementation',
+  'Student Recruitment',
+  'Market Development',
+  'Institutional Partnerships',
+  'In-Country Representation',
   'Partnership Enquiry',
   'Media & Press',
   'General Enquiry',

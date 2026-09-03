@@ -16,7 +16,7 @@ const values = [
   {
     number: '03',
     title: 'Execution Over Advice',
-    body: 'Consulting that stays on paper is worthless. We embed ourselves in our clients\' operations, seeing every initiative through to measurable outcomes — not just the roadmap.',
+    body: 'Consulting that stays on paper is worthless. We embed ourselves in our partners\' recruitment and partnership operations, seeing every initiative through to measurable outcomes — not just the roadmap.',
   },
   {
     number: '04',

@@ -10,10 +10,10 @@ const footerLinks = {
     { label:"Careers", href:"/careers" },
   ],
   Services: [
+    { label:"Student Recruitment", href:"/services#recruitment" },
     { label:"Market Development", href:"/services#development" },
-    { label:"Market Entry", href:"/services#entry" },
-    { label:"Market Presence", href:"/services#presence" },
-    { label:"Market Expansion", href:"/services#expansion" },
+    { label:"Institutional Partnerships", href:"/services#partnerships" },
+    { label:"In-Country Representation", href:"/services#representation" },
   ],
   "Connect": [
     { label:"News & Insights", href:"/news" },
@@ -42,8 +42,8 @@ export default function Footer() {
               </span>
             </div>
             <p style={{ fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"13px",fontWeight:300,lineHeight:1.75,color:"rgba(250,250,248,0.4)",marginBottom:"28px",maxWidth:"260px" }}>
-              Specialised market entry firm helping academic institutions and global
-              businesses expand across Asia and Pakistan.
+              Empowering universities, colleges, and educational organisations to
+              expand internationally across South and Southeast Asia.
             </p>
             <a href="mailto:hello@arintls.com" style={{
               display:"flex",alignItems:"center",gap:"8px",
