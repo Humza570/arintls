@@ -166,15 +166,15 @@ export default function AboutHero() {
           }}
         >
           {[
-            { num: '2018', label: 'Founded' },
-            { num: '20+', label: 'Partner Institutions' },
-            { num: '7', label: 'Markets Covered' },
+            { num: 'Partnership-Led', label: 'Long-term alliances' },
+            { num: 'Locally Rooted', label: 'Teams on the ground' },
+            { num: 'Execution-Focused', label: 'Strategy that delivers' },
           ].map((stat) => (
             <div key={stat.num} style={{ borderLeft: '1px solid rgba(197,160,85,0.3)', paddingLeft: '24px' }}>
               <div
                 style={{
                   fontFamily: 'var(--font-cormorant)',
-                  fontSize: '48px',
+                  fontSize: '28px',
                   fontWeight: 700,
                   color: 'var(--gold)',
                   lineHeight: 1,

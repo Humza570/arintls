@@ -81,18 +81,18 @@ export default function AboutStrip() {
             {/* Stats 2x2 */}
             <div style={{ display:"grid",gridTemplateColumns:"1fr 1fr",border:"1px solid rgba(250,250,248,0.1)" }}>
               {[
-                {v:"2018",l:"Founded"},
-                {v:"7",l:"Countries Served"},
-                {v:"30+",l:"Team Members"},
-                {v:"20+",l:"Partner Institutions"},
+                {v:"Student Recruitment",l:"Core Service"},
+                {v:"Market Development",l:"Core Service"},
+                {v:"Institutional Partnerships",l:"Core Service"},
+                {v:"In-Country Representation",l:"Core Service"},
               ].map((item,i) => (
-                <div key={item.l} style={{
-                  padding:"24px",
+                <div key={item.v} style={{
+                  padding:"32px 20px",
                   borderRight: i%2===0 ? "1px solid rgba(250,250,248,0.08)" : "none",
                   borderBottom: i<2 ? "1px solid rgba(250,250,248,0.08)" : "none",
                   textAlign:"center",
                 }}>
-                  <p style={{ fontFamily:"'Playfair Display',serif",fontSize:"clamp(28px,3vw,38px)",fontWeight:400,color:"#FAFAF8",lineHeight:1,marginBottom:"6px" }}>{item.v}</p>
+                  <p style={{ fontFamily:"'Playfair Display',serif",fontSize:"clamp(17px,1.6vw,22px)",fontWeight:400,color:"#FAFAF8",lineHeight:1.2,marginBottom:"10px" }}>{item.v}</p>
                   <p style={{ fontFamily:"'Plus Jakarta Sans',sans-serif",fontSize:"9px",fontWeight:600,letterSpacing:"0.22em",textTransform:"uppercase",color:"rgba(250,250,248,0.3)" }}>{item.l}</p>
                 </div>
               ))}

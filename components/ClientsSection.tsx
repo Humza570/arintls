@@ -2,14 +2,11 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-const clients = [
-  "University of Bradford","Falmouth University","University of Reading",
-  "University of Otago","St. Mary's University","University of Vaasa",
-  "JMC Academy","Education New Zealand","Domus Academy","IES Abroad",
-  "University of Bradford","Falmouth University","University of Reading",
-  "University of Otago","St. Mary's University","University of Vaasa",
-  "JMC Academy","Education New Zealand","Domus Academy","IES Abroad",
-];
+const partners = ["University of East Anglia", "Geomatika University", "SEGi University"];
+// The marquee scrolls by -50%, so the list is two identical halves; each half repeats
+// the partners enough times to span a wide screen.
+const half = [...partners, ...partners, ...partners, ...partners];
+const clients = [...half, ...half];
 
 const testimonials = [
   {

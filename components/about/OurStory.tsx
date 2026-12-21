@@ -21,12 +21,12 @@ const milestones = [
   {
     year: '2022',
     title: 'Regional Scale',
-    body: 'With offices in Lahore and Karachi and partner networks across the Gulf and Central Asia, ARINTLS now serves institutions across seven high-growth markets.',
+    body: 'With offices in Lahore and Karachi and partner networks across the Gulf and Central Asia, ARINTLS now serves institutions across high-growth markets.',
   },
   {
     year: 'Today',
     title: 'Accelerating the Future',
-    body: 'Over 20 partner institutions, thousands of student placements, and a growing network of education partners later — we continue to set the standard for what an international education consultancy should look like.',
+    body: 'Years of student placements and a growing network of education partners later — we continue to set the standard for what an international education consultancy should look like.',
   },
 ];
 
