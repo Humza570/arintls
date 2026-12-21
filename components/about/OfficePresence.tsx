@@ -19,14 +19,6 @@ const offices = [
     email: 'karachi@arintls.com',
     phone: '+92 21 XXXX XXXX',
   },
-  {
-    city: 'Dubai',
-    country: 'UAE',
-    type: 'Partner Office',
-    address: 'Business Bay, Dubai',
-    email: 'uae@arintls.com',
-    phone: '+971 4 XXX XXXX',
-  },
 ];
 
 export default function OfficePresence() {
@@ -103,7 +95,7 @@ export default function OfficePresence() {
         </div>
 
         {/* Offices */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2px', background: 'rgba(197,160,85,0.15)' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '2px', background: 'rgba(197,160,85,0.15)' }}>
           {offices.map((office, i) => (
             <div
               key={office.city}

@@ -8,8 +8,6 @@ const universities = [
   { name: 'RMIT University', country: 'Australia', focus: 'Design, Technology, Business', since: '2017' },
   { name: 'Griffith University', country: 'Australia', focus: 'Health, Environment, Law', since: '2019' },
   { name: 'Limkokwing University', country: 'Malaysia', focus: 'Creative Arts, Design, IT', since: '2014' },
-  { name: 'University of Wollongong in Dubai', country: 'UAE', focus: 'Business, Engineering, IT', since: '2020' },
-  { name: 'Canadian University Dubai', country: 'UAE', focus: 'Business, Architecture, Engineering', since: '2021' },
 ];
 
 export default function UniversityPartners() {
@@ -33,7 +31,7 @@ export default function UniversityPartners() {
             </h2>
           </div>
           <p className="up-fade" style={{ fontFamily: 'var(--font-dm)', fontSize: '15px', lineHeight: 1.8, color: 'rgba(15,15,25,0.55)', maxWidth: '380px', opacity: 0, transform: 'translateY(24px)', transition: 'opacity 0.7s ease 0.2s, transform 0.7s ease 0.2s' }}>
-            A selective portfolio of accredited universities across the UK, Australia, Malaysia, and the UAE — each chosen for academic quality, student outcomes, and market relevance.
+            A selective portfolio of accredited universities across the UK, Australia, and Malaysia — each chosen for academic quality, student outcomes, and market relevance.
           </p>
         </div>
 
