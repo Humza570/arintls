@@ -1,7 +1,7 @@
 "use client";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { ArrowRight, MapPin } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const Globe3D = dynamic(() => import("./Globe3D"), { ssr: false });
 
@@ -35,24 +35,6 @@ export default function HeroSection() {
         padding:"120px clamp(28px,5vw,80px) 80px clamp(28px,5vw,80px)",
         position:"relative", zIndex:3,
       }}>
-        {/* Location tags */}
-        <div style={{ display:"flex", gap:"12px", flexWrap:"wrap", marginBottom:"40px", animation:"fadeUp 0.7s ease 0.1s both" }}>
-          {["Pakistan", "UAE", "Central Asia"].map(loc => (
-            <span key={loc} style={{
-              display:"inline-flex", alignItems:"center", gap:"5px",
-              fontFamily:"'Plus Jakarta Sans',sans-serif",
-              fontSize:"10px", fontWeight:600, letterSpacing:"0.2em",
-              textTransform:"uppercase",
-              color:"rgba(184,137,42,0.85)",
-              border:"1px solid rgba(184,137,42,0.25)",
-              padding:"5px 12px",
-              background:"rgba(184,137,42,0.06)",
-            }}>
-              <MapPin size={9}/> {loc}
-            </span>
-          ))}
-        </div>
-
         <h1 style={{
           fontFamily:"'Playfair Display',serif", fontWeight:400,
           fontSize:"clamp(44px,5.5vw,76px)",
@@ -139,7 +121,7 @@ export default function HeroSection() {
           animation:"slideLeft 0.8s ease 1.2s both",
         }}>
           <div style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontSize:"9px", fontWeight:700, letterSpacing:"0.25em", textTransform:"uppercase", color:"var(--gold-lt)", marginBottom:"4px" }}>Market Presence</div>
-          <div style={{ fontFamily:"'Playfair Display',serif", fontSize:"20px", fontWeight:400, color:"#FAFAF8", lineHeight:1.1 }}>South &amp; Southeast Asia<br/><em style={{fontSize:"14px", fontWeight:300, color:"rgba(250,250,248,0.5)"}}>Pakistan · UAE · Central Asia</em></div>
+          <div style={{ fontFamily:"'Playfair Display',serif", fontSize:"20px", fontWeight:400, color:"#FAFAF8", lineHeight:1.1 }}>South &amp; Southeast Asia</div>
         </div>
       </div>
 
