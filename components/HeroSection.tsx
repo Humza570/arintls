@@ -70,7 +70,7 @@ export default function HeroSection() {
           </Link>
         </div>
 
-        {/* Stats row */}
+        {/* Highlights row */}
         <div style={{
           display:"grid", gridTemplateColumns:"repeat(3,1fr)",
           gap:"0",
@@ -80,13 +80,13 @@ export default function HeroSection() {
           animation:"fadeUp 0.8s ease 0.7s both",
         }}>
           {[
-            { n:"20+", l:"University Partners" },
-            { n:"7",   l:"Markets Covered" },
-            { n:"6",   l:"Core Services" },
+            { t:"Partnership-Led", d:"Long-term university alliances" },
+            { t:"Locally Rooted",  d:"Teams on the ground" },
+            { t:"Execution-Focused", d:"Strategy that delivers" },
           ].map((s,i) => (
-            <div key={s.l} style={{ borderRight: i<2 ? "1px solid rgba(255,255,255,0.08)":"none", paddingRight: i<2?"20px":"0", paddingLeft: i>0?"20px":"0" }}>
-              <div style={{ fontFamily:"'Playfair Display',serif", fontSize:"clamp(28px,3vw,40px)", fontWeight:400, color:"#FAFAF8", lineHeight:1 }}>{s.n}</div>
-              <div style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontSize:"10px", fontWeight:600, letterSpacing:"0.18em", textTransform:"uppercase", color:"rgba(250,250,248,0.35)", marginTop:"6px" }}>{s.l}</div>
+            <div key={s.t} style={{ borderRight: i<2 ? "1px solid rgba(255,255,255,0.08)":"none", paddingRight: i<2?"20px":"0", paddingLeft: i>0?"20px":"0" }}>
+              <div style={{ fontFamily:"'Playfair Display',serif", fontSize:"clamp(16px,1.5vw,20px)", fontWeight:400, color:"#FAFAF8", lineHeight:1.2 }}>{s.t}</div>
+              <div style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontSize:"10px", fontWeight:600, letterSpacing:"0.18em", textTransform:"uppercase", color:"rgba(250,250,248,0.35)", marginTop:"8px" }}>{s.d}</div>
             </div>
           ))}
         </div>
