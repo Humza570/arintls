@@ -16,13 +16,6 @@ const offices = [
     phone: '+92 21 XXXX XXXX',
     email: 'karachi@arintls.com',
   },
-  {
-    city: 'Dubai',
-    label: 'Partner Office',
-    address: 'Business Bay, Dubai, UAE',
-    phone: '+971 4 XXX XXXX',
-    email: 'uae@arintls.com',
-  },
 ];
 
 const enquiryTypes = [

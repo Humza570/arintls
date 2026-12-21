@@ -81,7 +81,6 @@ export default function CTASection() {
                 {[
                   { city:"Lahore", country:"Pakistan" },
                   { city:"Karachi", country:"Pakistan" },
-                  { city:"Dubai", country:"UAE" },
                   { city:"Gurugram", country:"India" },
                 ].map(o => (
                   <div key={o.city} style={{ display:"flex",alignItems:"center",gap:"10px" }}>
